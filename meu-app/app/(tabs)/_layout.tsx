@@ -5,34 +5,36 @@ export default function LayoutAbas() {
   return (
     <Tabs
       screenOptions={{
-        tabBarActiveTintColor: 'red',
-        tabBarInactiveTintColor: 'blue',
+        tabBarActiveTintColor: '#2E7D32',
+        tabBarInactiveTintColor: '#777777',
       }}
     >
       <Tabs.Screen
-        name="index"
+        name="agricultura"
         options={{
-          title: 'Home',
+          title: 'Agricultura familiar',
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="home-outline" size={size * 0.75} color={color} />
+            <Ionicons name="leaf-outline" size={size} color={color} />
           ),
         }}
       />
+
       <Tabs.Screen
-        name="perfil"
+        name="meis"
         options={{
-          title: 'Perfil',
+          title: 'Apoio aos microempreendedores',
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="person-outline" size={size * 0.75} color={color} />
+            <Ionicons name="briefcase-outline" size={size} color={color} />
           ),
         }}
       />
+
       <Tabs.Screen
-        name="configuracao"
+        name="doacoes"
         options={{
-          title: 'Configuração',
+          title: 'Gestão de doações',
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="settings-outline" size={size * 0.75} color={color} />
+            <Ionicons name="heart-outline" size={size} color={color} />
           ),
         }}
       />
